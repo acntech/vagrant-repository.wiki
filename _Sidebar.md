@@ -1,1 +1,1 @@
-See the Architecture page for details of the technical architecture of the Vagrant Repository.
+See the [[Architecture|Architecture]] page for details of the technical architecture of the Vagrant Repository.
