@@ -1,1 +1,1 @@
-This page describes the architecture of the Vagrant Repo.
+This page describes the architecture of the Vagrant Repository.
