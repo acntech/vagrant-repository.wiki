@@ -1,13 +1,17 @@
 This page describes the architecture of the Vagrant Repository.
 
 ## Components
+The diagram shows an coarse grained overview of the components that make up the Vagrant Repository.
 ![Component Diagram](https://i.imgur.com/sPDjvCW.png)
 
+#### Description
+The Vagrant Repository is composed of three main parts. The Repository Manager GUI, the Repository Manager API (containing the Box Metadata Store) and the Box File Store (containing the web server for serving files).
+
 ## API
-### GUI API
+#### GUI API
 This API is used by the GUI frontend application to fetch metadata about hosted boxes, and to store new boxes.
 
-### Repository API
+#### Repository API
 This API is used by Vagrant clients to retrieve metadata about hosted boxes, versions, and download URL.
 
 The API exposes an endpoint that has the following JSON schema:
