@@ -56,3 +56,12 @@ The API exposes an endpoint that has the following JSON schema:
     ]
 }
 ```
+
+## GUI
+The Repository Manager GUI is comprised of a set of pages that allow users to manage their hosted Vagrant boxes.
+
+* User login page
+* User create/edit page
+* Boxes overview page
+* Box details page
+* Box create/edit page
