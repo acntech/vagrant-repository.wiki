@@ -5,6 +5,8 @@ This page describes the architecture of the Vagrant Repository.
 
 ## API
 ### GUI API
+This API is used by the GUI frontend application to fetch metadata about hosted boxes, and to store new boxes.
+
 ### Repository API
 This API is used by Vagrant clients to retrieve metadata about hosted boxes, versions, and download URL.
 The API exposes an endpoint that has the following JSON schema:
