@@ -2,6 +2,7 @@ This page describes the architecture of the Vagrant Repository.
 
 ## Components
 The diagram shows an coarse grained overview of the components that make up the Vagrant Repository.
+
 ![Component Diagram](https://i.imgur.com/sPDjvCW.png)
 
 ### Description
